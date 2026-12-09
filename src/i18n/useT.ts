@@ -31,6 +31,10 @@ export const strings = {
     ru: "Проектируем сад, планируем работы и следим, чтобы на объекте строили точно по проекту. 15 лет опыта в Швеции — работаем в Москве и Московской области.",
     en: "We design the garden, plan the works and make sure the site is built to the design. 15 years of experience in Sweden, now working across Moscow and the Moscow region.",
   },
+  "hero.cta": {
+    ru: "Записаться на консультацию",
+    en: "Book a consultation",
+  },
   "hero.stat1.value": { ru: "15 лет", en: "15 years" },
   "hero.stat1.label": { ru: "в дизайне и строительстве", en: "in design and construction" },
   "hero.stat2.value": { ru: "300+", en: "300+" },
@@ -62,7 +66,7 @@ export const strings = {
     en: "Independent landscape designer and project manager",
   },
   "studio.title": {
-    ru: "Создаем пространство, в котором хочется жить",
+    ru: "Создаём пространство, в котором хочется жить",
     en: "We create a space you want to live in",
   },
   "studio.caption": {
@@ -79,7 +83,7 @@ export const strings = {
   },
   "studio.body2": {
     ru: "Скандинавский сад — фирменный стиль PlanoLand. Это философия ощущения, состояния и мысли, в которой среда формируется вокруг человека.",
-    en: "The Scandinavian garden is PlanoLand’s signature style — a philosophy of feeling, state and thought, where the environment is shaped around the person.",
+    en: "The Scandinavian garden is PlanoLand's signature style — a philosophy of feeling, state and thought, where the environment is shaped around the person.",
   },
   "studio.cta": { ru: "Подробнее о нас", en: "More about us" },
 
@@ -125,7 +129,7 @@ export const strings = {
     ru: "Расскажите о своём участке",
     en: "Tell us about your plot",
   },
-  "form.submit": { ru: "Отправить", en: "Send" },
+  "form.submit": { ru: "Отправить заявку", en: "Send request" },
   "form.sending": { ru: "Отправка…", en: "Sending…" },
   "form.success": {
     ru: "Сообщение отправлено! ✓",
@@ -163,7 +167,7 @@ export const strings = {
   // ---- Footer ----
   "footer.msk": {
     ru: "Москва, ул. Зорге, д. 9А",
-    en: "Zorge street 9A, Moscow",
+    en: "9A Zorge Street, Moscow",
   },
   "footer.area": {
     ru: "Москва и Московская область",
@@ -189,7 +193,8 @@ export const strings = {
     en: "Our site uses cookies to improve your experience. Yandex.Metrica also uses cookies.",
   },
   "cookie.ok": { ru: "OK", en: "OK" },
-  "chat.label": { ru: "чат", en: "chat" },
+  "chat.label": { ru: "Заявка", en: "Contact" },
+  "header.language": { ru: "Язык", en: "Language" },
 
   // ---- Project detail ----
   "project.next": { ru: "Следующий проект", en: "Next project" },
@@ -201,7 +206,7 @@ export const strings = {
   "project.spec.location": { ru: "Локация", en: "Location" },
   "project.spec.year": { ru: "Год", en: "Year" },
   "project.spec.status": { ru: "Статус", en: "Status" },
-  "project.spec.status.realized": { ru: "Реализован", en: "Realized" },
+  "project.spec.status.realized": { ru: "Реализован", en: "Completed" },
   "project.spec.status.concept": { ru: "Концепция", en: "Concept" },
   "project.aboutTitle": { ru: "О проекте", en: "About the project" },
 
@@ -212,10 +217,14 @@ export const strings = {
   },
 
   // ---- Services ----
-    "services.eyebrow": {
-      ru: "Услуги студии",
-      en: "Studio services",
-    },
+  "services.eyebrow": {
+    ru: "Услуги студии",
+    en: "Studio services",
+  },
+  "services.photoAlt": {
+    ru: "Синиша Предраговић — основатель и дизайнер студии PlanoLand",
+    en: "Sinisa Predragović — founder and designer of PlanoLand",
+  },
     "services.title": {
       ru: "Проектирование и ведение проекта",
       en: "Design and project management",
@@ -232,8 +241,8 @@ export const strings = {
     en: "The person who makes gardens",
   },
   "team.lede": {
-    ru: "PlanoLand — независимая студия ландшафтного дизайна, основанная Синишей Предраговичем. Он проектирует сады, считает объёмы, планирует работы и приезжает на объект, чтобы убедиться, что построено по чертежу. 15 лет опыта в Швеции, теперь студия работает в Москве и Московской области.",
-    en: "PlanoLand is an independent landscape design studio founded by Sinisa Predragović. He designs the gardens, calculates quantities, plans the works and comes to the site to check that it is built to the drawing. Fifteen years of experience in Sweden, now working across Moscow and the Moscow region.",
+    ru: "PlanoLand — независимая студия ландшафтного дизайна, основанная Синишей Предраговићем. Он проектирует сады, считает объёмы, планирует работы и приезжает на объект, чтобы убедиться, что построено по чертежу. 15 лет опыта в Швеции, теперь студия работает в Москве и Московской области.",
+    en: "PlanoLand is an independent landscape design studio founded by Sinisa Predragović. He designs the gardens, calculates quantities, plans the works and comes to the site to check that it is built to the drawing. 15 years of experience in Sweden, now working across Moscow and the Moscow region.",
   },
   "team.studioNoteTitle": { ru: "Студия", en: "The studio" },
   "team.studioNote": {
@@ -248,8 +257,8 @@ export const strings = {
     en: "Tell us about your plot",
   },
   "contacts.lede": {
-    ru: "Оставьте заявку — менеджер свяжется в течение рабочего дня и предложит время для первой встречи.",
-    en: "Leave a request — the manager will contact you within a business day and propose a time for the first meeting.",
+    ru: "Оставьте заявку — мы свяжемся с вами в течение рабочего дня и предложим время для первой встречи.",
+    en: "Leave a request — we will get back to you within a business day and suggest a time for the first meeting.",
   },
   "contacts.msk": { ru: "Офис", en: "Office" },
   "contacts.area": {
@@ -279,6 +288,7 @@ export const strings = {
 
   // ---- Legal ----
   "legal.updated": { ru: "Последнее обновление", en: "Last updated" },
+  "legal.eyebrow": { ru: "Правовая информация", en: "Legal information" },
   "legal.toc": { ru: "Содержание", en: "Contents" },
 
   // ---- 404 ----

@@ -18,10 +18,10 @@ const navItems: { to: string; key: StringKey }[] = [
 
 const LOCALES: Locale[] = ["ru", "en"];
 
-function LanguageSwitcher() {
+function LanguageSwitcher({ className = "" }: { className?: string }) {
   const { locale, setLocale } = useLang();
   return (
-    <div className="hidden items-center gap-2 sm:flex">
+    <div className={`flex items-center gap-2 ${className}`}>
       {LOCALES.map((code) => (
         <button
           key={code}
@@ -48,7 +48,11 @@ export default function Header() {
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-stone/20 bg-cream/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-[1760px] items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-10">
-        <Link to={lp("/")} className="shrink-0" aria-label="PlanoLand home">
+        <Link
+          to={lp("/")}
+          className="shrink-0"
+          aria-label={`PlanoLand — ${t("nav.home")}`}
+        >
           <Wordmark size="sm" />
         </Link>
         <nav className="hidden flex-1 justify-center gap-5 xl:flex">
@@ -71,7 +75,7 @@ export default function Header() {
           <div className="hidden gap-3 lg:flex">
             <a href={contactInfo.phoneHref}>{contactInfo.phone}</a>
           </div>
-          <LanguageSwitcher />
+          <LanguageSwitcher className="hidden sm:flex" />
           <button
             type="button"
             onClick={() => setMenuOpen((open) => !open)}
@@ -102,6 +106,12 @@ export default function Header() {
                 {t(item.key)}
               </NavLink>
             ))}
+            {/* Language switch — the header switcher is hidden on small
+                screens, so phones need it inside the menu. */}
+            <div className="mt-2 flex items-center gap-4 border-t border-graphite/15 pt-3 text-xs font-semibold uppercase tracking-[0.18em] text-graphite/70">
+              <span>{t("header.language")}</span>
+              <LanguageSwitcher />
+            </div>
           </div>
         </nav>
       )}

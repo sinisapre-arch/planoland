@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import PageHeader from "../components/PageHeader";
 import Seo from "../components/Seo";
 import ServiceIcon, { type ServiceIconName } from "../components/ServiceIcon";
@@ -483,12 +484,12 @@ export default function Services() {
                   ? "Мы помогаем заранее согласовать планировку, размеры, высоты, материалы и последовательность работ. А если у вас уже есть проект, проверим, можно ли использовать его и дополнить только тем, чего не хватает. Так вы вкладываетесь в нужные решения и снижаете риск повторных работ, лишних закупок и поисков скрытых коммуникаций в будущем."
                   : "We help you agree the layout, dimensions, levels, materials and work sequence before construction. If you already have a design, we can check whether it can be used and add only what is missing. That helps you pay for the decisions you need and reduces the risk of rework, unnecessary purchases and future guesswork about buried utilities."}
               </p>
-              <a
-                href={localePath("/contacts")}
+              <Link
+                to={localePath("/contacts")}
                 className="mt-6 inline-flex min-h-12 items-center justify-center bg-cream px-6 py-3 text-sm font-bold uppercase tracking-wide text-graphite transition-colors hover:bg-cream/85"
               >
                 {isRu ? "Обсудить задачу" : "Discuss your project"}
-              </a>
+              </Link>
             </div>
           </div>
           <div className="mt-12 grid gap-6 border-t border-cream/15 pt-6 md:grid-cols-3">
@@ -641,19 +642,19 @@ export default function Services() {
                 : "Tell us about the site and the result you need. We’ll propose a scope and provide a detailed quote."}
             </p>
           </div>
-          <a
-            href={localePath("/contacts")}
+          <Link
+            to={localePath("/contacts")}
             className="inline-flex min-h-12 items-center justify-center bg-graphite px-7 py-3 text-sm font-bold uppercase tracking-wide text-cream transition-colors hover:bg-graphite/80"
           >
             {isRu ? "Обсудить задачу" : "Discuss your project"}
-          </a>
+          </Link>
         </div>
       </section>
 
       <section className="relative h-[50vh] min-h-[360px] w-full overflow-hidden bg-graphite">
         <img
           src={assets.studio}
-          alt={t("nav.services")}
+          alt={t("services.photoAlt")}
           className="absolute inset-0 h-full w-full object-cover opacity-80"
         />
       </section>

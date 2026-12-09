@@ -40,7 +40,9 @@ const lastmod = new Date().toISOString().slice(0, 10);
 
 const entry = (p, priority) => {
   const ru = `${SITE}${p}`;
-  const en = `${SITE}/en${p === "/" ? "" : p}`;
+  // The English home page is /en/ (with the trailing slash) to match the
+  // canonical URL that src/components/Seo.tsx publishes for /en/.
+  const en = p === "/" ? `${SITE}/en/` : `${SITE}/en${p}`;
   return `  <url>
     <loc>${ru}</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="${ru}"/>

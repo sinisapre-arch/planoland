@@ -4,7 +4,7 @@ import Seo from "../components/Seo";
 import { useLang } from "../i18n/LangContext";
 import { type StringKey, useT } from "../i18n/useT";
 
-const SITE_DOMAIN = "planoland.ru";
+const SITE_DOMAIN = "planoland.vercel.app";
 
 type LegalDoc = {
   key: "policy" | "agree" | "documents" | "policy-yandex";
@@ -54,11 +54,11 @@ const docs: LegalDoc[] = [
     body: {
       ru: [
         "Раздел содержит документы, необходимые для работы с PlanoLand: уставные документы, реквизиты, типовые формы договоров.",
-        "По запросу менеджер пришлёт актуальный комплект документов на электронную почту.",
+        "По запросу мы пришлём актуальный комплект документов на электронную почту.",
       ],
       en: [
         "This section contains the documents needed to work with PlanoLand: statutory documents, company details and standard contract templates.",
-        "On request, the manager will send the current document set by email.",
+        "On request, we will send the current document set by email.",
       ],
     },
   },
@@ -101,7 +101,7 @@ export default function Legal() {
     <>
       <Seo title={t(doc.titleKey)} description={paragraphs[0]} />
       <PageHeader
-        eyebrow={t("legal.updated")}
+        eyebrow={t("legal.eyebrow")}
         title={t(doc.titleKey)}
         tone="cream"
       />

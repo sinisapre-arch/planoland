@@ -43,6 +43,13 @@ function Hero() {
                 </span>
               ))}
           </h1>
+          {/* Primary action — visible without scrolling, in both languages. */}
+          <Link
+            to={lp("/contacts")}
+            className="mt-8 inline-flex min-h-12 items-center justify-center bg-graphite px-7 py-3 text-[11px] font-black uppercase tracking-[0.22em] text-cream transition hover:bg-moss"
+          >
+            {t("hero.cta")}
+          </Link>
         </div>
         <div className="flex flex-col justify-end gap-10 lg:items-end">
           <p className="max-w-xl text-base leading-relaxed text-graphite/85 sm:text-xl lg:text-2xl lg:leading-snug">
@@ -280,13 +287,13 @@ function PortfolioPreview() {
       className="bg-cream px-4 py-20 text-graphite sm:px-6 lg:px-10 lg:py-28"
     >
       <div className="mx-auto max-w-[1760px]">
-        <div className="mb-10 flex items-end justify-between gap-6 border-b border-graphite/25 pb-5">
+        <div className="mb-10 flex flex-col items-start gap-3 border-b border-graphite/25 pb-5 sm:flex-row sm:items-end sm:justify-between sm:gap-6">
           <h2 className="font-expanded text-[13.5vw] font-black uppercase leading-none tracking-[-0.07em] sm:text-7xl lg:text-8xl xl:text-9xl">
             {t("portfolio.title")}
           </h2>
           <Link
             to={lp("/portfolio")}
-            className="hidden border-b border-graphite pb-1 text-[11px] font-bold uppercase tracking-[0.2em] sm:inline-flex"
+            className="inline-flex border-b border-graphite pb-1 text-[11px] font-bold uppercase tracking-[0.2em]"
           >
             {t("portfolio.all")}
           </Link>
@@ -330,6 +337,9 @@ function ConsultCta() {
         >
           <input
             type="text"
+            name="name"
+            autoComplete="name"
+            aria-label={t("cta.name")}
             required
             minLength={FIELD_LIMITS.name.min}
             maxLength={FIELD_LIMITS.name.max}
@@ -340,6 +350,9 @@ function ConsultCta() {
           />
           <input
             type="text"
+            name="contact"
+            autoComplete="tel"
+            aria-label={t("cta.contact")}
             required
             minLength={FIELD_LIMITS.contact.min}
             maxLength={FIELD_LIMITS.contact.max}
@@ -349,7 +362,9 @@ function ConsultCta() {
             placeholder={t("cta.contact")}
           />
           <textarea
+            name="message"
             rows={4}
+            aria-label={t("form.message")}
             maxLength={FIELD_LIMITS.message.max}
             value={form.values.message}
             onChange={(e) => form.setValue("message", e.target.value)}

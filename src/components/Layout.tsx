@@ -11,16 +11,20 @@ function CookieAndChat() {
   const lp = useLocalePath();
   const [accepted, setAccepted] = useState(false);
 
+  // One shared contact entry point, kept above the cookie bar and clear of
+  // the form submit button on phones.
+  const chatButton = (
+    <Link
+      to={lp("/contacts")}
+      className="fixed bottom-28 right-3 z-40 grid h-12 w-12 place-items-center rounded-full bg-graphite text-[9px] font-black uppercase tracking-[0.14em] text-cream shadow-2xl sm:bottom-8 sm:right-8 sm:h-16 sm:w-16 sm:text-[10px] sm:tracking-[0.18em]"
+      aria-label={t("chat.label")}
+    >
+      {t("chat.label")}
+    </Link>
+  );
+
   if (accepted) {
-    return (
-      <Link
-        to={lp("/contacts")}
-        className="fixed bottom-24 right-4 z-40 grid h-16 w-16 place-items-center rounded-full bg-graphite text-[10px] font-black uppercase tracking-[0.18em] text-cream shadow-2xl sm:bottom-8 sm:right-8"
-        aria-label={t("chat.label")}
-      >
-        {t("chat.label")}
-      </Link>
-    );
+    return chatButton;
   }
 
   return (
@@ -39,13 +43,7 @@ function CookieAndChat() {
           </button>
         </div>
       </div>
-      <Link
-        to={lp("/contacts")}
-        className="fixed bottom-24 right-4 z-40 grid h-16 w-16 place-items-center rounded-full bg-graphite text-[10px] font-black uppercase tracking-[0.18em] text-cream shadow-2xl sm:bottom-8 sm:right-8"
-        aria-label={t("chat.label")}
-      >
-        {t("chat.label")}
-      </Link>
+      {chatButton}
     </>
   );
 }

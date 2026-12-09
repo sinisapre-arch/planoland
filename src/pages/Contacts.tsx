@@ -42,6 +42,9 @@ export default function Contacts() {
           >
             <input
               type="text"
+              name="name"
+              autoComplete="name"
+              aria-label={t("cta.name")}
               required
               minLength={FIELD_LIMITS.name.min}
               maxLength={FIELD_LIMITS.name.max}
@@ -52,6 +55,9 @@ export default function Contacts() {
             />
             <input
               type="text"
+              name="contact"
+              autoComplete="tel"
+              aria-label={t("cta.contact")}
               required
               minLength={FIELD_LIMITS.contact.min}
               maxLength={FIELD_LIMITS.contact.max}
@@ -61,7 +67,9 @@ export default function Contacts() {
               placeholder={t("cta.contact")}
             />
             <textarea
+              name="message"
               rows={5}
+              aria-label={t("form.message")}
               maxLength={FIELD_LIMITS.message.max}
               value={form.values.message}
               onChange={(e) => form.setValue("message", e.target.value)}
