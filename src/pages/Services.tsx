@@ -28,6 +28,9 @@ export default function Services() {
   const concept = service("Концептуальный проект");
   const working = service("Рабочая документация");
   const visualization = service("3D-визуализация к проекту");
+  const dendroplan = service("Дендроплан и посадочная ведомость");
+  const lighting = service("Проект освещения участка");
+  const irrigation = service("Проект автополива");
   const supervision = service("Авторский надзор");
   const works = service("Ведение проекта");
   const care = service("Уход");
@@ -157,12 +160,12 @@ export default function Services() {
               {isRu ? "Вынос точек по готовому проекту" : "Set-out from an existing design"}
             </h4>
             <p className="mt-2 text-sm font-semibold text-graphite/70">
-              {isRu ? "от 12 000 ₽" : "from ₽12,000"}
+              {isRu ? "от 18 000 ₽ за выезд" : "from ₽18,000 per visit"}
             </p>
             <p className="mt-4 text-sm leading-relaxed text-graphite/75">
               {isRu
-                ? "Если проект подготовила ваша строительная компания или другой проектировщик, вынесем GNSS-приёмником (GPS) до 10 согласованных точек по предоставленному DWG на участке до 10 соток. Это помогает перенести готовое решение на местность без разметки «на глаз» и заказа дублирующего проекта. Сначала проверим DWG и систему координат; выезд за пределы МКАД рассчитывается отдельно."
-                : "If your contractor or another designer prepared the plan, we can set out up to 10 agreed points with a GNSS receiver (GPS) from the supplied DWG on plots up to 10 sotkas. This transfers the existing design to the site without setting points by eye or commissioning a duplicate plan. We review the DWG and coordinate system first; travel outside MKAD is quoted separately."}
+                ? "Если проект подготовила ваша строительная компания или другой проектировщик, вынесем GNSS-приёмником (GPS) до 10 согласованных точек по предоставленному DWG на участке до 10 соток. Стоимость выезда — от 18 000 ₽, каждая точка сверх десяти — от 2 000 ₽. Это помогает перенести готовое решение на местность без разметки «на глаз» и заказа дублирующего проекта. Сначала проверим DWG и систему координат; выезд за пределы МКАД рассчитывается отдельно."
+                : "If your contractor or another designer prepared the plan, we can set out up to 10 agreed points with a GNSS receiver (GPS) from the supplied DWG on plots up to 10 sotkas. The visit costs from ₽18,000, and each point beyond the first ten from ₽2,000 per point. This transfers the existing design to the site without setting points by eye or commissioning a duplicate plan. We review the DWG and coordinate system first; travel outside MKAD is quoted separately."}
             </p>
           </article>
           <article className="border border-graphite/15 bg-white/40 p-6 sm:p-7">
@@ -215,14 +218,17 @@ export default function Services() {
           {serviceCard(concept)}
           {serviceCard(working)}
           {serviceCard(visualization)}
+          {serviceCard(dendroplan)}
+          {serviceCard(lighting)}
+          {serviceCard(irrigation)}
           <article className="border border-graphite/15 bg-white/40 p-6 sm:p-7">
             <h4 className="font-expanded text-xl font-black uppercase leading-tight tracking-[-0.03em]">
               {isRu ? "Как считать цены" : "How the prices work"}
             </h4>
             <p className="mt-4 text-sm leading-relaxed text-graphite/70">
               {isRu
-                ? "Цены за сотку (100 м²) указаны для участков до 10 соток с исходными данными, достаточными для проектирования. Минимальная стоимость покрывает объём работы даже на небольшом участке. Пакеты «Концептуальный проект» и «Рабочая документация» — альтернативные итоговые цены, они не складываются: концептуальный проект даёт решение по планировке, рабочая документация — то же решение с размерами, отметками и материалами, по которому можно строить. GNSS-обмер, дренаж и ливнёвка (от 12 000 ₽), освещение, автополив, ведомости объёмов/материалов и 3D-визуализация рассчитываются отдельно. Итоговый состав и цена фиксируются после брифа."
-                : "Per-sotka (100 m²) rates apply to sites up to 10 sotkas with suitable base information. The minimum fee reflects the design effort even for a small plot. The Concept Design and Detailed Working Design prices are alternative package totals; they are not added together: the concept design gives the layout decision, the working documentation gives that same decision with dimensions, levels and materials — the set you can build from. GNSS site measurement, drainage and stormwater (from ₽12,000), lighting, irrigation, material/quantity schedules and 3D visualization are priced separately. The final scope and price are confirmed after a brief."}
+                ? "Цены за сотку (100 м²) указаны для участков до 10 соток с исходными данными, достаточными для проектирования. Минимальная стоимость покрывает объём работы даже на небольшом участке. Пакеты «Концептуальный проект» (от 9 000 ₽/сотка, минимум 70 000 ₽) и «Рабочая документация» (от 12 000 ₽/сотка, минимум 120 000 ₽) — альтернативные итоговые цены, они не складываются: концептуальный проект даёт решение по планировке, рабочая документация — то же решение с размерами, отметками и материалами, по которому можно строить. GNSS-обмер, дренаж и ливнёвка (от 18 000 ₽), проект освещения (от 25 000 ₽), проект автополива (от 25 000 ₽), дендроплан и посадочная ведомость (от 25 000 ₽), ведомость материалов и смета (от 15 000 ₽), расчёт объёмов выемки и насыпи (от 12 000 ₽) и 3D-визуализация (от 30 000 ₽) рассчитываются отдельно. Ведение проекта — от 45 000 ₽/мес, авторский надзор — от 15 000 ₽ за выезд, от 35 000 ₽/мес или от 120 000 ₽/сезон, сезонный уход — от 25 000 ₽/мес. Итоговый состав и цена фиксируются после брифа."
+                : "Per-sotka (100 m²) rates apply to sites up to 10 sotkas with suitable base information. The minimum fee reflects the design effort even for a small plot. The Concept Design (from ₽9,000/sotka, ₽70,000 minimum) and Detailed Working Design (from ₽12,000/sotka, ₽120,000 minimum) prices are alternative package totals; they are not added together: the concept design gives the layout decision, the working documentation gives that same decision with dimensions, levels and materials — the set you can build from. GNSS site measurement, drainage and stormwater (from ₽18,000), lighting design (from ₽25,000), irrigation design (from ₽25,000), the dendroplan and planting schedule (from ₽25,000), the material schedule and estimate (from ₽15,000), cut-and-fill volume calculation (from ₽12,000) and 3D visualization (from ₽30,000) are priced separately. Project management runs from ₽45,000/month, design supervision from ₽15,000 per visit, ₽35,000/month or ₽120,000 per season, and seasonal care from ₽25,000/month. The final scope and price are confirmed after a brief."}
             </p>
           </article>
         </>
@@ -299,6 +305,9 @@ export default function Services() {
               title: isRu
                 ? "Ведомость материалов и предварительная смета"
                 : "Material schedule & preliminary estimate",
+              price: isRu
+                ? "от 15 000 ₽ за комплект · или от 2 000 ₽/сотка"
+                : "from ₽15,000 per set · or from ₽2,000 per sotka",
               body: isRu
                 ? "Посчитаем объёмы покрытий и оснований, бордюров, грунта, растений и других позиций по согласованным чертежам. В таблице можно сопоставить количества и актуальные ориентировочные цены поставщиков."
                 : "Calculate quantities for paving and sub-bases, kerbs, soil, plants and other items from agreed drawings. The schedule can pair quantities with current indicative supplier prices.",
@@ -308,6 +317,7 @@ export default function Services() {
             },
             {
               title: isRu ? "Расчёт объёмов выемки и насыпи" : "Cut-and-fill volume calculation",
+              price: isRu ? "от 12 000 ₽ за участок" : "from ₽12,000 per site",
               body: isRu
                 ? "По существующим и проектным отметкам рассчитаем объём разработки и подсыпки грунта, баланс земляных масс и ориентировочную потребность в вывозе или завозе."
                 : "Using existing and proposed levels, calculate excavation and fill volumes, cut/fill balance, and indicative soil removal or import needs.",
@@ -323,6 +333,11 @@ export default function Services() {
               <h4 className="font-expanded text-xl font-black uppercase leading-tight tracking-[-0.03em]">
                 {item.title}
               </h4>
+              {item.price && (
+                <p className="mt-2 text-sm font-semibold text-graphite/70">
+                  {item.price}
+                </p>
+              )}
               <p className="mt-4 text-sm leading-relaxed text-graphite/75">{item.body}</p>
               <p className="mt-4 border-l-2 border-sage pl-4 text-sm leading-relaxed text-graphite/65">
                 <span className="font-bold uppercase tracking-wide">
@@ -396,7 +411,7 @@ export default function Services() {
               {isRu ? "Разовая помощь на объекте" : "One-off on-site support"}
             </h4>
             <p className="mt-2 text-sm font-semibold text-graphite/70">
-              {isRu ? "от 15 000 ₽ / выезд" : "from ₽15,000 / visit"}
+              {isRu ? "от 15 000 ₽ за выезд" : "from ₽15,000 per visit"}
             </p>
             <p className="mt-4 text-sm leading-relaxed text-graphite/75">
               {isRu
@@ -413,8 +428,8 @@ export default function Services() {
       title: isRu ? "Уход за садом" : "Garden care",
       navTitle: isRu ? "Уход" : "Care",
       lede: isRu
-        ? "Сад приживается и живёт десятилетиями, если за ним следят. Состав ухода определяем на брифе."
-        : "A garden establishes and lives for decades if someone looks after it. The scope is set at the brief.",
+        ? "Сад приживается и живёт десятилетиями, если за ним следят. Сезонный уход — с апреля по октябрь, от 25 000 ₽/мес; разовый выезд — от 15 000 ₽."
+        : "A garden establishes and lives for decades if someone looks after it. Seasonal care runs from April to October, from ₽25,000/month; a single visit is from ₽15,000.",
       content: (
         <>
           {serviceCard(care)}

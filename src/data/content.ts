@@ -37,8 +37,8 @@ export const services: {
     tag: { ru: "Для планировки и первичной оценки", en: "For layout and initial pricing" },
     recommended: true,
     price: {
-      ru: "от 5 000 ₽/сотка · минимум 50 000 ₽",
-      en: "from ₽5,000/sotka · ₽50,000 minimum",
+      ru: "от 9 000 ₽/сотка · минимум 70 000 ₽",
+      en: "from ₽9,000/sotka · ₽70,000 minimum",
     },
     body: {
       ru: "Проектируем сад на основе фактических данных участка — рельефа, существующих объектов и ограничений, — а не по фотографии. Для каждого клиента создаём персональную страницу проекта с чертежами, решениями по планировке и правками. Вы следите за ходом работы, обсуждаете решения на каждом этапе и утверждаете планировку до того, как начинается рабочая документация.",
@@ -65,8 +65,8 @@ export const services: {
     title: { ru: "Рабочая документация", en: "Detailed design" },
     tag: { ru: "Для точной реализации", en: "For precise construction" },
     price: {
-      ru: "от 8 000 ₽/сотка · минимум 80 000 ₽",
-      en: "from ₽8,000/sotka · ₽80,000 minimum",
+      ru: "от 12 000 ₽/сотка · минимум 120 000 ₽",
+      en: "from ₽12,000/sotka · ₽120,000 minimum",
     },
     body: {
       ru: "Документация, по которой можно строить: разбивочные чертежи с размерами и высотными отметками, планы покрытий и посадочных зон, схема рулонного или посевного газона, вертикальная планировка с уклонами и подбор материалов. Отдельные проекты освещения, полива и дренажа — по согласованию; состав документации фиксируется для каждого проекта.",
@@ -93,8 +93,8 @@ export const services: {
   {
     title: { ru: "3D-визуализация к проекту", en: "3D visualization add-on" },
     price: {
-      ru: "от 30 000 ₽ за комплект",
-      en: "from ₽30,000 per set",
+      ru: "от 30 000 ₽ за комплект (до 3 ракурсов) · дополнительный ракурс от 8 000 ₽ · пакет 5–6 ракурсов от 45 000 ₽",
+      en: "from ₽30,000 per set (up to 3 views) · extra view from ₽8,000 · 5–6 view package from ₽45,000",
     },
     body: {
       ru: "Фотореалистичные 3D-визуализации будущего сада; базовый комплект — до 3 ракурсов.",
@@ -107,21 +107,30 @@ export const services: {
     includes: [
       { ru: "Добавляется к выбранному проекту", en: "Added to a selected design package" },
       { ru: "Число ракурсов и детализация согласуются заранее", en: "Agree the number of views and detail level in advance" },
+      { ru: "Дополнительный ракурс — от 8 000 ₽", en: "An extra view — from ₽8,000" },
+      { ru: "Пакет 5–6 ракурсов — от 45 000 ₽", en: "A 5–6 view package — from ₽45,000" },
     ],
   },
   {
     title: { ru: "Авторский надзор", en: "Design supervision" },
-    price: { ru: "от 15 000 ₽ / выезд", en: "from ₽15,000 / visit" },
+    price: {
+      ru: "от 15 000 ₽ за выезд · от 35 000 ₽/мес · от 120 000 ₽/сезон",
+      en: "from ₽15,000 per visit · from ₽35,000/month · from ₽120,000 per season",
+    },
     body: {
       ru: "Приезжаем на объект в ходе строительства, сверяем работы с утверждённым проектом, отметками и объёмами и даём указания на месте. Это главная гарантия того, что сад построен так, как нарисован — и возможность поймать ошибку до того, как её закопают.",
       en: "We come to the site during construction, check the work against the approved design, levels and quantities, and give instructions on the spot. This is the main guarantee that the garden is built the way it was drawn — and the chance to catch a mistake before it is buried.",
     },
+    includes: [
+      { ru: "Ежемесячное сопровождение на объекте — от 35 000 ₽/мес", en: "Monthly site supervision — from ₽35,000/month" },
+      { ru: "Сезонное сопровождение — от 120 000 ₽/сезон", en: "Seasonal supervision — from ₽120,000 per season" },
+    ],
   },
   {
     title: { ru: "Ведение проекта", en: "Project management" },
     price: {
-      ru: "Рассчитывается после осмотра участка",
-      en: "Quoted after the site review",
+      ru: "от 45 000 ₽/мес · 3–4% от бюджета работ · минимум 150 000 ₽/сезон",
+      en: "from ₽45,000/month · 3–4% of the works budget · ₽150,000 minimum per season",
     },
     body: {
       ru: "Строительство выполняет подрядчик, которого выбираете вы. Мы готовим проект, объёмы, ведомость и график работ, передаём их подрядчику и ведём проект: согласовываем с ним решения по ходу работ, сверяем объёмы и отвечаем за то, чтобы готовый сад соответствовал чертежу. Объёмы и сметы фиксируются до начала работ, а на объекте присутствует дизайнер.",
@@ -135,13 +144,63 @@ export const services: {
   {
     title: { ru: "Уход", en: "Maintenance" },
     price: {
-      ru: "Рассчитывается после брифа",
-      en: "Quoted after the brief",
+      ru: "от 25 000 ₽/мес (апрель–октябрь) · разовый выезд от 15 000 ₽",
+      en: "from ₽25,000/month (April–October) · single visit from ₽15,000",
     },
     body: {
       ru: "Сезонный уход, чтобы сад прижился и жил десятилетиями.",
       en: "Seasonal care helps the garden establish itself and thrive for decades.",
     },
+    includes: [
+      { ru: "Сезонное обслуживание, апрель–октябрь — от 25 000 ₽/мес", en: "Seasonal service, April–October — from ₽25,000/month" },
+      { ru: "Разовый выезд — от 15 000 ₽", en: "A single visit — from ₽15,000" },
+    ],
+  },
+  {
+    title: { ru: "Дендроплан и посадочная ведомость", en: "Dendroplan and planting schedule" },
+    price: {
+      ru: "от 25 000 ₽ · полная ведомость с количествами от 45 000 ₽",
+      en: "from ₽25,000 · full schedule with quantities from ₽45,000",
+    },
+    body: {
+      ru: "Подбор видов и состав посадочных зон по согласованной планировке: что растёт и где. Полная ведомость добавляет количества и размеры растений для закупки.",
+      en: "Plant selection and the composition of planting zones for the agreed layout: what grows and where. The full schedule adds quantities and sizes for purchasing.",
+    },
+    why: {
+      ru: "План проектирования сам по себе не говорит, сколько растений купить и сколько это стоит. Ведомость связывает проект с закупкой и сметой.",
+      en: "The plan on its own does not say how many plants to buy or what they cost. The schedule connects the design with purchasing and the estimate.",
+    },
+    includes: [
+      { ru: "Зоны посадки и подбор видов — от 25 000 ₽", en: "Planting zones and species selection — from ₽25,000" },
+      { ru: "Полная ведомость с количествами и размерами — от 45 000 ₽", en: "Full schedule with quantities and sizes — from ₽45,000" },
+      { ru: "Составляется по вашим пожеланиям и условиям участка", en: "Prepared around your preferences and site conditions" },
+    ],
+  },
+  {
+    title: { ru: "Проект освещения участка", en: "Site lighting design" },
+    price: { ru: "от 25 000 ₽", en: "from ₽25,000" },
+    body: {
+      ru: "Схема освещения с расстановкой светильников, сценариями по времени суток и кабельными трассами: что, где и как подключать.",
+      en: "A lighting layout with fixture positions, scenarios by time of day and cable routes: what goes where and how to connect it.",
+    },
+    includes: [
+      { ru: "План расстановки светильников и групп", en: "Fixture and group layout" },
+      { ru: "Сценарии освещения по времени суток", en: "Lighting scenarios by time of day" },
+      { ru: "Кабельные трассы и точки подключения", en: "Cable routes and connection points" },
+    ],
+  },
+  {
+    title: { ru: "Проект автополива", en: "Irrigation design" },
+    price: { ru: "от 25 000 ₽ (до 10 соток)", en: "from ₽25,000 (up to 10 sotkas)" },
+    body: {
+      ru: "План полива для участка до 10 соток: зоны, количество и тип дождевателей, трубные трассы и подключение к воде.",
+      en: "An irrigation plan for plots up to 10 sotkas: zones, sprinkler counts and types, pipe runs and the water connection.",
+    },
+    includes: [
+      { ru: "Зоны полива и подбор дождевателей", en: "Irrigation zones and sprinkler selection" },
+      { ru: "Трубные трассы и подключение к воде", en: "Pipe runs and the water connection" },
+      { ru: "Схема для участка до 10 соток", en: "A layout for plots up to 10 sotkas" },
+    ],
   },
 ];
 
@@ -152,7 +211,7 @@ export const serviceFaq: { question: LocalizedString; answer: LocalizedString }[
   },
   {
     question: { ru: "Входит ли планировочная концепция в цену проекта?", en: "Is the layout concept included in the design price?" },
-    answer: { ru: "Да. И концептуальный проект, и рабочая документация включают разработку и согласование планировочного решения. Концептуальный проект даёт генплан и основные планы сада — что и где будет, без размеров и высот. Рабочая документация добавляет подробные размеры и отметки для дорожек, площадок, бордюров, газона и посадочных зон — то, по чему подрядчик строит, а не уточняет. Конкретные виды и количество растений, дендроплан и ассортиментная/посадочная ведомость в эти пакеты не входят: их можно заказать отдельно после согласования планировки, пожеланий и бюджета. Дренаж и ливнёвка, освещение, автополив, GNSS-съёмка, ведомости материалов и 3D-визуализация также рассчитываются отдельно. Пакеты «Концептуальный проект» и «Рабочая документация» — альтернативные цены, они не складываются.", en: "Yes. Both the concept design and the detailed working design include developing and agreeing the layout. The concept design gives the general and key garden plans — what goes where, without dimensions or levels. The detailed working design adds precise dimensions and levels for paths, paved areas, kerbs, lawn and planting areas — what a contractor builds from rather than asks about. Specific plant varieties and quantities, a dendroplan and planting schedule are not included in these packages; they can be scoped separately once the layout, preferences and budget are agreed. Drainage and stormwater, lighting, irrigation, GNSS survey, material schedules and 3D visualisation are also priced separately. The Concept Design and Detailed Working Design packages are alternative prices, not cumulative." },
+    answer: { ru: "Да. И концептуальный проект, и рабочая документация включают разработку и согласование планировочного решения. Концептуальный проект даёт генплан и основные планы сада — что и где будет, без размеров и высот. Рабочая документация добавляет подробные размеры и отметки для дорожек, площадок, бордюров, газона и посадочных зон — то, по чему подрядчик строит, а не уточняет. Конкретные виды и количество растений, дендроплан и ассортиментная/посадочная ведомость в эти пакеты не входят: их можно заказать отдельно после согласования планировки, пожеланий и бюджета — дендроплан с зонами и видами от 25 000 ₽, полная ведомость с количествами от 45 000 ₽. Дренаж и ливнёвка (от 18 000 ₽), проект освещения (от 25 000 ₽), проект автополива (от 25 000 ₽), GNSS-съёмка, ведомость материалов (от 15 000 ₽) и 3D-визуализация (от 30 000 ₽) также считаются отдельно. Пакеты «Концептуальный проект» и «Рабочая документация» — альтернативные цены, они не складываются.", en: "Yes. Both the concept design and the detailed working design include developing and agreeing the layout. The concept design gives the general and key garden plans — what goes where, without dimensions or levels. The detailed working design adds precise dimensions and levels for paths, paved areas, kerbs, lawn and planting areas — what a contractor builds from rather than asks about. Specific plant varieties and quantities, a dendroplan and planting schedule are not included in these packages; they can be scoped separately once the layout, preferences and budget are agreed — a dendroplan with zones and species from ₽25,000, a full schedule with quantities from ₽45,000. Drainage and stormwater (from ₽18,000), lighting design (from ₽25,000), irrigation design (from ₽25,000), GNSS survey, the material schedule (from ₽15,000) and 3D visualization (from ₽30,000) are also priced separately. The Concept Design and Detailed Working Design packages are alternative prices, not cumulative." },
   },
   {
     question: { ru: "Сколько правок входит в стоимость проекта?", en: "How many revisions are included in the design price?" },
@@ -160,11 +219,11 @@ export const serviceFaq: { question: LocalizedString; answer: LocalizedString }[
   },
   {
     question: { ru: "Входит ли в проект дендроплан с перечнем растений?", en: "Does the design include a plant schedule?" },
-    answer: { ru: "Нет. В проекте показываются газон и границы посадочных зон; растения в 3D служат для визуального образа сада. Подбор видов, количества и размеров растений, дендроплан и посадочная ведомость — отдельный этап. Его состав и бюджет можно определить после утверждения планировки и обсуждения ваших пожеланий.", en: "No. The design shows the lawn and planting-area boundaries; plants in 3D are illustrative. Selecting plant varieties, quantities and sizes, and preparing a dendroplan and planting schedule are a separate stage. Its scope and budget can be agreed after the layout and your preferences are approved." },
+    answer: { ru: "Нет. В проекте показываются газон и границы посадочных зон; растения в 3D служат для визуального образа сада. Подбор видов, количества и размеров растений, дендроплан и посадочная ведомость — отдельный этап: дендроплан с зонами и видами от 25 000 ₽, полная ведомость с количествами и размерами от 45 000 ₽. Состав и бюджет этого этапа уточняются после утверждения планировки и обсуждения ваших пожеланий.", en: "No. The design shows the lawn and planting-area boundaries; plants in 3D are illustrative. Selecting plant varieties, quantities and sizes, and preparing a dendroplan and planting schedule are a separate stage — a dendroplan with zones and species from ₽25,000, a full schedule with quantities and sizes from ₽45,000. Its scope and budget can be agreed after the layout and your preferences are approved." },
   },
   {
     question: { ru: "Можно работать по проекту моей строительной компании?", en: "Can you work from a design prepared by my contractor?" },
-    answer: { ru: "Да. После проверки исходного DWG и системы координат можно отдельно заказать вынос согласованных точек GNSS-приёмником (GPS), обмер существующего участка или фиксацию проложенных коммуникаций до засыпки.", en: "Yes. After checking the source DWG and coordinate system, you can book set-out of agreed points with a GNSS receiver (GPS), existing-site measurement or recording installed utilities before backfill." },
+    answer: { ru: "Да. После проверки исходного DWG и системы координат можно отдельно заказать вынос согласованных точек GNSS-приёмником (GPS) — от 18 000 ₽ за выезд, до 10 точек, сверх 10 точек — от 2 000 ₽ за точку, — обмер существующего участка или фиксацию проложенных коммуникаций до засыпки.", en: "Yes. After checking the source DWG and coordinate system, you can book set-out of agreed points with a GNSS receiver (GPS) — from ₽18,000 per visit for up to 10 points, from ₽2,000 per point beyond 10 — existing-site measurement or recording installed utilities before backfill." },
   },
   {
     question: { ru: "Для чего нужен обмер участка, если есть кадастровый план?", en: "Why measure the site if I already have a cadastral plan?" },
@@ -181,7 +240,7 @@ export const drainagePackages: {
 }[] = [
   {
     title: { ru: "План дренажа и ливнёвки 2D", en: "2D drainage & stormwater plan" },
-    price: { ru: "от 12 000 ₽", en: "from ₽12,000" },
+    price: { ru: "от 18 000 ₽", en: "from ₽18,000" },
     description: {
       ru: "Схема для участка до 10 соток: как собрать воду с территории и водостоков кровли, где проложить трубы и колодцы и куда отвести сток. Заранее согласованный маршрут помогает бригаде избежать импровизации и переделок при монтаже.",
       en: "A plan for plots up to 10 sotkas showing how to collect water from the site and roof downpipes, route pipes and wells, and direct the outflow. An agreed route helps the crew avoid guesswork and rework during installation.",
@@ -194,7 +253,7 @@ export const drainagePackages: {
   },
   {
     title: { ru: "План с отметками и уклонами", en: "Plan with elevations and slopes" },
-    price: { ru: "от 25 000 ₽", en: "from ₽25,000" },
+    price: { ru: "от 30 000 ₽", en: "from ₽30,000" },
     description: {
       ru: "Рабочая схема с высотами и уклонами помогает перенести проектные отметки на участок и выполнить монтаж по заданному направлению стока, а не определять решения по месту.",
       en: "A working plan with elevations and slopes helps transfer design levels to the site and install to the intended flow direction instead of making decisions on the spot.",
@@ -215,13 +274,13 @@ export const drainagePackages: {
     includes: [
       { ru: "Один выезд: до 50 м трассы и 10 ключевых точек", en: "One visit: up to 50 m of pipe and 10 key points" },
       { ru: "Схема фактически проложенной трассы в PDF/DWG и таблица измеренных координат/отметок", en: "As-built route plan in PDF/DWG and a schedule of measured coordinates/elevations" },
-      { ru: "Отметки участков, отличающихся от предоставленного проекта", en: "Measured points that differ from the supplied design are identified" },
+      { ru: "Отметки участков, отличающихся от предоставленного проекта", en: "Points that differ from the supplied design are flagged" },
       { ru: "Документ для дальнейшего обслуживания, ремонта или строительства на участке", en: "A record to refer to during future maintenance, repairs or construction" },
     ],
   },
   {
     title: { ru: "Полный цикл: план, вынос и контроль", en: "Full service: plan, set-out and record" },
-    price: { ru: "от 52 000 ₽", en: "from ₽52,000" },
+    price: { ru: "от 58 000 ₽", en: "from ₽58,000" },
     description: {
       ru: "Проектируем, выносим точки и фиксируем фактическую трассу до засыпки. В итоге у вас остаётся измеренная исполнительная схема для сравнения с проектом и будущего обслуживания участка.",
       en: "We design the system, set out points and record the installed route before backfill. You receive a measured as-built record to compare with the design and keep for future site maintenance.",
